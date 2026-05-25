@@ -1,0 +1,79 @@
+:root {
+  /* 品牌色 */
+  --color-primary: #f5a623;
+  --color-primary-dark: #e8940f;
+  --color-text: #1a1a2e;
+  --color-text-secondary: #5c5c7a;
+  --color-text-muted: #9494b8;
+  --color-surface: #ffffff;
+  --color-surface-glass: rgba(255, 255, 255, 0.88);
+  --color-border: rgba(26, 26, 46, 0.08);
+  --color-shadow: rgba(26, 26, 46, 0.08);
+
+  /* 用户消息 */
+  --color-user-bg: #4f6ef7;
+  --color-user-text: #ffffff;
+
+  /* 圆角与间距 */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+
+  /* 布局 */
+  --header-height: auto;
+  --content-max-width: 920px;
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+
+  /* 断点参考（在 media query 中使用） */
+}
+
+/* 主页主题 */
+.theme-home {
+  --page-bg: linear-gradient(
+    145deg,
+    #fff8e7 0%,
+    #ffe8c8 35%,
+    #ffd4a3 70%,
+    #ffc078 100%
+  );
+  --page-accent: #f5a623;
+  --page-accent-soft: rgba(245, 166, 35, 0.15);
+}
+
+/* NBA 问答 */
+.theme-nba {
+  --page-bg: linear-gradient(
+    165deg,
+    #e8f4fc 0%,
+    #d4e8f7 40%,
+    #c5dff0 70%,
+    #b8d4eb 100%
+  );
+  --page-accent: #1d6fd8;
+  --page-accent-soft: rgba(29, 111, 216, 0.12);
+  --color-ai-bubble: #ffffff;
+  --color-cursor: #1d6fd8;
+  --color-header-accent: #1d6fd8;
+}
+
+/* 超级智能体 */
+.theme-manus {
+  --page-bg: linear-gradient(
+    165deg,
+    #f0ebff 0%,
+    #e4d9ff 40%,
+    #d8c8ff 70%,
+    #cbb8ff 100%
+  );
+  --page-accent: #6b4ce6;
+  --page-accent-soft: rgba(107, 76, 230, 0.12);
+  --color-ai-bubble: #ffffff;
+  --color-cursor: #6b4ce6;
+  --color-header-accent: #6b4ce6;
+}

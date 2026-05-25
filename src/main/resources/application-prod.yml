@@ -1,0 +1,17 @@
+# 可以编写生产环境的配置，会覆盖- application.yml 配置
+# 生产环境配置（无明文密钥，绝对安全）
+spring:
+  ai:
+    dashscope:
+      api-key: ${DASHSCOPE_API_KEY}
+      chat:
+        options:
+          model: qwen-max
+
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+
+search-api:
+  api-key: ${SEARCH_API_API_KEY}
